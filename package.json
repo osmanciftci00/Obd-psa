@@ -1,0 +1,13 @@
+{
+  "name": "peugeot-308-vti-diag",
+  "version": "1.0.0",
+  "description": "Peugeot 308 1.6 VTi (EP6 / Bosch MEV17.4) Vgate iCar Pro 2S BLE OBD2 Diagnostic App",
+  "dependencies": {
+    "@capacitor/android": "^6.1.2",
+    "@capacitor/core": "^6.1.2",
+    "@capacitor-community/bluetooth-le": "^6.0.1"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^6.1.2"
+  }
+}

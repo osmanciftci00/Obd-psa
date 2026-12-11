@@ -1,0 +1,10 @@
+{
+  "appId": "com.peugeot308.vti.diag",
+  "appName": "Peugeot 308 Diag",
+  "webDir": "www",
+  "bundledWebRuntime": false,
+  "android": {
+    "allowMixedContent": true,
+    "captureInput": true
+  }
+}
